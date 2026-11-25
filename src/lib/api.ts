@@ -140,6 +140,7 @@ const normalizeQueue = (item: QueueItem): QueueItem => {
     shampoo: String(item.shampoo || '').trim(),
     massagePressure: String(item.massagePressure || '').trim(),
     headPressure: String(item.headPressure || '').trim(),
+    finishDrink: String(item.finishDrink || '').trim(),
     caution: String(item.caution || '').trim(),
     status: validStatuses.includes(item.status) ? item.status : 'Waiting',
     timestamp: item.timestamp || createdAt,

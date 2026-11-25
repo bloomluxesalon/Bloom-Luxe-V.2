@@ -28,6 +28,7 @@ export function CustomerView() {
   const [shampoo, setShampoo] = useState("Chance rich");
   const [massagePressure, setMassagePressure] = useState("Medium");
   const [headPressure, setHeadPressure] = useState("Medium");
+  const [finishDrink, setFinishDrink] = useState("Coconut");
   const [caution, setCaution] = useState("");
 
   const todayStr = format(new Date(), "yyyy-MM-dd");
@@ -219,6 +220,7 @@ useEffect(() => {
       shampoo,
       massagePressure,
       headPressure,
+      finishDrink,
       caution,
       status: "Waiting" as const,
       timestamp: new Date().toISOString(),
@@ -693,6 +695,29 @@ if (lineUserId) {
                       type="radio"
                       checked={headPressure === value}
                       onChange={() => setHeadPressure(value)}
+                      className="accent-[var(--color-primary-brown)]"
+                    />
+                    <span className="text-[11px] sm:text-xs">{label}</span>
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-[#5A4A3D] font-medium text-sm mb-3">
+                Finis Dring
+              </label>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {[
+                  ["Coconut", "Coconut / น้ำมะพร้าว"],
+                  ["Jasmine Green Tea", "Jasmine Green Tea / ชามะลิ"],
+                ].map(([value, label]) => (
+                  <label key={value} className="radio-box flex-1">
+                    <input
+                      type="radio"
+                      checked={finishDrink === value}
+                      onChange={() => setFinishDrink(value)}
                       className="accent-[var(--color-primary-brown)]"
                     />
                     <span className="text-[11px] sm:text-xs">{label}</span>

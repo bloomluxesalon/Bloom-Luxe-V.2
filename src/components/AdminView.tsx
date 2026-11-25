@@ -368,7 +368,7 @@ const renderQueueCard = (q: QueueItem) => {
       </div>
 
       <div className="grid gap-3 px-4 py-3 md:grid-cols-[1fr_auto]">
-        <div className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4 lg:grid-cols-8">
+        <div className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4 lg:grid-cols-9">
           <div>
             <div className="text-[11px] font-bold uppercase text-[#847568]">
               Course
@@ -432,6 +432,15 @@ const renderQueueCard = (q: QueueItem) => {
             </div>
             <div className="truncate font-semibold">
               {q.headPressure || "-"}
+            </div>
+          </div>
+
+          <div>
+            <div className="text-[11px] font-bold uppercase text-[#847568]">
+              Finis Dring
+            </div>
+            <div className="truncate font-semibold">
+              {q.finishDrink || "-"}
             </div>
           </div>
         </div>

@@ -12,6 +12,7 @@ export interface QueueItem {
   shampoo: string;
   massagePressure: string;
   headPressure: string;
+  finishDrink: string;
   caution: string;
   status: 'Pending' | 'Waiting' | 'Serving' | 'Completed' | 'Cancelled' | 'Archived';
   timestamp: string;
