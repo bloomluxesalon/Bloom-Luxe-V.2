@@ -42,7 +42,7 @@ function MainApp() {
   };
 
   const handleLogin = () => {
-    if (password === '1234') {
+    if (password === '8989') {
       setShowLogin(false);
       setPage('admin');
       setPassword('');
